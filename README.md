@@ -1,4 +1,4 @@
-# Durr al-Quloob · درر القلوب
+# Durr · درر
 
 **An Islamic companion app for daily worship, built by [Oscar Tech](https://github.com/wesamk94/oscar-tech) · 2025**
 
@@ -24,7 +24,6 @@
 | 📿 **Digital tasbih** | Limited and unlimited counters |
 | 🔮 **Istikhara** | Two methods: by the Holy Quran and by the method of Imam Ali (AS) |
 | 🧭 **Visitors' guide** | Guidance and etiquette for visiting Imam Hussain (AS) |
-| 🔎 **Lost & found** | A reporting system for missing persons and found items during pilgrimages |
 
 ---
 
@@ -39,7 +38,6 @@ All religious content is **collected and reviewed manually** from trusted source
 We plan to publish the app's curated content here (duas, ziyarat, sermons) in open formats (JSON / CSV) so that developers and researchers can build on it.
 
 - Each item will keep a reference to its original source.
-- **Personal data from the lost & found system is never published.**
 
 ---
 
