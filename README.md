@@ -5,8 +5,10 @@
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.oscartech.samapp.samapp)
 [![Website](https://img.shields.io/badge/Web-durr.app-0A66C2)](https://www.durr.app/)
 
-> صدقة جارية لشهداء العراق
-> *A continuous charity (sadaqa jariya) dedicated to the martyrs of Iraq.*
+> **صدقة جارية لشهداء العراق، وإلى روح والدي رحمه الله.**
+> جُمع هذا المحتوى ورُوجع يدوياً بجهد طويل، ونضعه اليوم بين أيديكم مفتوحاً، حتى يبني عليه المطورون تطبيقاتهم ومشاريعهم بسهولة وسرعة.
+>
+> *A continuous charity (sadaqa jariya) for the martyrs of Iraq and for the soul of my late father. This content was collected and reviewed by hand over a long time. It is now open, so developers can build on it quickly and easily.*
 
 ---
 
@@ -33,11 +35,22 @@ All religious content is **collected and reviewed manually** from trusted source
 
 ---
 
-## 🗂️ Open data (coming soon)
+## 🗂️ Open data
 
-We plan to publish the app's curated content here (duas, ziyarat, sermons) in open formats (JSON / CSV) so that developers and researchers can build on it.
+The app's curated content is available as JSON in [`data/`](data/), with full Arabic diacritics:
 
-- Each item will keep a reference to its original source.
+| File | Content |
+|---|---|
+| [`duas.json`](data/duas.json) | 27 duas |
+| [`weekday_duas.json`](data/weekday_duas.json) | 7 duas, one per weekday |
+| [`ziyarat.json`](data/ziyarat.json) | 18 ziyarat |
+| [`devotions.json`](data/devotions.json) | Salawat, taqibat, munajat and tasbihat (41 sections) |
+| [`hijri_months.json`](data/hijri_months.json) | Recommended acts for 8 Hijri months (92 sections) |
+| [`istikhara_quran.json`](data/istikhara_quran.json) | 26 verses with meanings for istikhara |
+
+Details and field descriptions: [`data/README.md`](data/README.md).
+
+**License:** data is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use it freely; please credit **Durr** as the source.
 
 ---
 
